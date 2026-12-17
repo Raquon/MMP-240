@@ -1,0 +1,31 @@
+@font-face {
+  font-family: Fira;
+  src: url(fonts/FiraSans-Book.otf);
+}
+#cointainer {width: 800px;
+             background-color:darkred;
+            margin:auto;}
+
+h1,h2,h3{color:rgba(102, 255, 0, 0.788);
+    font-family:'Fira', Geneva, Tahoma, sans-serif, Cochin, Georgia, Times, 'Times New Roman', serif, 'Times New Roman', Times, serif;
+background-color:blueviolet}
+
+a{font-family:'Fira';}
+.coca{background-color:rgb(145, 188, 28)}
+.dr pepper{background-color:darkblue}
+.sprite{background-color: dodgerblue;}
+.pepsi{background-color: indigo;}
+
+    p {font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif, Helvetica, sans-serif;
+    width:500px;
+}
+.citation {font-size:10px;
+        width:300px}
+
+
+a:link {color:chocolate
+}
+
+
+
+a:visited {color:coral}
